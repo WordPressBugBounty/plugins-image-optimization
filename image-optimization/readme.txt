@@ -4,7 +4,7 @@ Tags: image optimization, image compression, convert webp, convert avif, perform
 Requires at least: 6.7
 Tested up to: 7.0
 Requires PHP: 7.4
-Stable tag: 1.7.8
+Stable tag: 1.7.9
 License: GPL-3
 License URI: https://www.gnu.org/licenses/gpl-3.0.en.html
 
@@ -57,6 +57,8 @@ This plugin uses a 3rd party service operated by Elementor, which accepts a stan
 
 == Related Plugins ==
 [Email Deliverability](https://wordpress.org/plugins/site-mailer/): Effortlessly manage transactional emails. High deliverability, logs and statistics, and no SMTP plugins needed.
+
+[Sticklight](https://stkl.it/iorepo): Your client's site loads fast. Everything around it should too. When a client asks for an app, a dashboard or a landing page beyond their WordPress site, they expect it to perform just as well, even if it was built with AI. Sticklight, from the team behind Elementor, lets your agency build it fast and check it before launch with Production Ready checks for performance, quality and SEO, then host it in one place.
 
 == Installation ==
 
@@ -118,6 +120,9 @@ You can report security bugs through the Patchstack Vulnerability Disclosure Pro
 5. Image Optimization - Image Optimization in the Media Uploader
 
 == Changelog ==
+
+= 1.7.9 2026-12-07 =
+* Tweak: Updated the related plugins list
 
 = 1.7.8 2026-11-17 =
 * Tweak: Moved the plugin menu under the Media menu

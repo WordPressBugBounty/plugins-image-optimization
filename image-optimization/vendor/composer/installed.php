@@ -3,7 +3,7 @@
         'name' => 'elementor/image-optimizer',
         'pretty_version' => 'dev-main',
         'version' => 'dev-main',
-        'reference' => 'c1a71bf77332997281702386b466736a896a9d46',
+        'reference' => 'd2084d38e37f7ff7deb896b64ec42280f407eeef',
         'type' => 'library',
         'install_path' => __DIR__ . '/../../',
         'aliases' => array(),
@@ -13,7 +13,7 @@
         'elementor/image-optimizer' => array(
             'pretty_version' => 'dev-main',
             'version' => 'dev-main',
-            'reference' => 'c1a71bf77332997281702386b466736a896a9d46',
+            'reference' => 'd2084d38e37f7ff7deb896b64ec42280f407eeef',
             'type' => 'library',
             'install_path' => __DIR__ . '/../../',
             'aliases' => array(),
